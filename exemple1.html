@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width= device-width, initial scale=1.0"/>
+        <title>formulaire</title>
+
+
+
+        <style>
+            form{
+                width: 200px;
+                
+                border: 1px solid;
+                
+                }
+            .body{
+                background-color: rgb(122, 200, 233);
+                font-size:20px;
+            }
+            .fieldset{
+            width: 250px;
+         }
+            .titre{
+                color:rgb(196, 230, 255);
+                font-weight:bolder;
+             } 
+             .legend{
+            text-transform:uppercase;
+            }
+            .btn{
+                background-color:rgb(43, 156, 226);
+                color: rgb(43, 168, 226);
+                padding: 5px;
+                border:none
+                rgb(0, 204, 255)
+                
+             }
+             .btn :hover{
+                background-color: rgb(78, 7, 7);
+                box-shadow: 2px 2px 5px;
+            }
+
+            .formulaire{
+                display: flex;
+                flex-direction: column-reverse;
+                width: 300px;
+                margin: 40px auto;
+            }
+
+            
+                
+            
+                
+                
+             
+
+             label {
+                flex: 1 1 150px;
+                margin-right: 0cqb;
+             }
+
+             input {
+                flex: content;
+            
+            }
+
+            input, textarea, select {
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 10px;
+                border:1px solid;
+                border-radius: 5px;
+                box-sizing: border-box;
+                font-size: 10px;
+                font-family: Arial, sans-serif;
+             }
+
+             input:focus, textarea:focus, select:focus{
+                border-color: blue;
+                outline: none;
+                box-shadow: 0cqb;
+            
+            
+            
+            }
+            
+            </style>
+            
+        </head>
+    <body>
+        <section>
+        <fieldset>
+            <h2><legend>Information</legend></h2>
+            <form>
+                <div>
+                <label  for="prenom" class="titre">Prénom:</label>
+                <input type="text" name="prenom" id="prenom" />
+                </div>
+
+                <div>
+                <label for="nom" class="titre">Nom:</label>
+                <input type="text" name="nom" id="nom" />
+                </div>
+
+                <div>
+                <label for="email" class="titre">Email</label>
+                <input type="text" name="email" id="email" />
+                </div>
+
+                <div>
+                <label for="password" class="titre">Mot de passe:</label>
+                <input type="text" name="password" id="password"/>
+                </div>
+
+                <div>
+                <label for="profession"></label>
+                </div>
+
+                <div>
+                <select>
+                    <option disabled>...selectionner...</option>
+                    <option>Programmeur</option>
+                    <option>Entrepreneur</option>
+                    <option>Tailleur</option>
+                </select>
+                </div>
+
+                <div>
+                <h2><label for="">Situation</label></h2>
+                <input type="radio" name="situation" checked> Marié
+                <input type="radio" name="situation" checked> Celibataire
+                </div>
+
+             </form>
+        
+
+        
+            
+            
+
+        
+               
+            
+            
+            
+            
+
+                
+            
+            
+            
+
+            <button type="submit" class="btn">Valider</button>
+            
+        </fielset>
+    </section>
+            
+    </body>
+
+</html>
